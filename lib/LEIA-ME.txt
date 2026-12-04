@@ -1,0 +1,5 @@
+Coloque nesta pasta o driver JDBC da Microsoft para SQL Server:
+mssql-jdbc-13.6.2.jre11.jar
+
+Depois adicione o JAR ao Java Build Path do Eclipse:
+Project > Properties > Java Build Path > Libraries > Classpath > Add JARs.
